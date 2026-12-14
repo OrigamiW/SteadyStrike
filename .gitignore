@@ -1,0 +1,40 @@
+# Local signals, study logs, model bundles and generated reports
+/data/
+/outputs/
+*.csv
+!/results/results_binary.csv
+!/results/results_live_binary.csv
+!/results/results_valence_binary.csv
+!/results/results_live_valence_binary.csv
+!/results/results_multiclass.csv
+!/results/study_choices.csv
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.onnx
+*.zip
+*.log
+.env
+.env.*
+
+# Python and editor files
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Unity build and editor caches
+/unity/[Ll]ibrary/
+/unity/[Tt]emp/
+/unity/[Oo]bj/
+/unity/[Bb]uild*/
+/unity/[Ll]ogs/
+/unity/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
